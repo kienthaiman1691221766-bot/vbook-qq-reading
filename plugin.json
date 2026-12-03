@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "name": "QQ Reading"
+  },
+  "data": [
+    {
+      "name": "QQ Reading",
+      "author": "vBook QQ Reading adapter",
+      "version": 1,
+      "source": "https://mshuku.read.qq.com",
+      "description": "Duyệt danh mục và đọc chương văn bản công khai",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "path": "https://raw.githubusercontent.com/kienthaiman1691221766-bot/vbook-qq-reading/main/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/kienthaiman1691221766-bot/vbook-qq-reading/main/icon.png"
+    }
+  ]
+}
